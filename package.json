@@ -1,0 +1,13 @@
+{
+  "name": "tugas18",
+  "version": "1.0.0",
+  "description": "Cypress API testing with ReqRes",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.4"
+  }
+}
